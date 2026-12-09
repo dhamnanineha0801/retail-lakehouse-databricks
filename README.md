@@ -112,6 +112,8 @@ The seasonal baseline slightly outperformed the model. With only ~2 years of wee
 
 **Streamlit app demo**
 
+[app-demo.webm](https://github.com/user-attachments/assets/110a1822-96d3-43f6-8416-39324d7be80e)
+
 ## Assumptions and trade-offs
 
 - **Rows without a customer ID** stay in Silver because they are real revenue, but are excluded from customer analytics (RFM, CLTV).
