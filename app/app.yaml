@@ -1,0 +1,6 @@
+command: ["streamlit", "run", "app.py"]
+env: 
+  - name: DATABRICKS_WAREHOUSE_ID 
+    valueFrom: sql-warehouse 
+  - name: GENIE_SPACE_ID 
+    value: "<paste your Genie space id>"
